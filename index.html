@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f0">
+  <meta name="description" content="Explore financing options for your Jamaican business.">
+  <title>Finance Finder — Find your way forward</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Finance Finder home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span>finance<span class="brand-light">finder</span><small>JAMAICA</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#about">About this tool</a>
+    </nav>
+    <a class="header-cta" href="#finder">Find funding <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE GUIDANCE. A BIGGER POSSIBILITY.</div>
+        <h1>Good ideas deserve <em>room to grow.</em></h1>
+        <p>Finding funding shouldn’t be the hardest part of building your business. Let’s find a place to start, together.</p>
+        <a class="button button-dark" href="#finder">Find my financing <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="sparkle" aria-hidden="true">✳</span> Made for the businesses moving Jamaica forward.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-sun"></div>
+        <div class="art-hill art-hill-back"></div>
+        <div class="art-hill art-hill-front"></div>
+        <div class="art-road"></div>
+        <div class="art-building">
+          <div class="roof"></div><div class="awning"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="building-body"><div class="window"><span></span><span></span></div><div class="door"></div></div>
+        </div>
+        <div class="art-plant"><span></span><span></span><span></span></div>
+        <div class="art-label"><span>✦</span> BIG THINGS<br>START SMALL.</div>
+        <div class="art-caption">FOR EVERY KIND OF AMBITION <span>↗</span></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="For Jamaica's small businesses">
+      <span>FOR THE MAKERS</span><b>✳</b><span>THE DREAMERS</span><b>✳</b><span>THE GROWERS</span><b>✳</b><span>THE DOERS</span><b>✳</b><span>THE NEXT GENERATION</span><b>✳</b>
+    </div>
+
+    <section class="finder-section" id="finder">
+      <div class="section-intro">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h2>Let’s find your <em>way forward.</em></h2>
+        <p>Tell us a little about your business and what you’re working towards. We’ll point you to financing options worth exploring.</p>
+        <div class="intro-details">
+          <div><span class="detail-icon">◷</span><span><strong>Just a few minutes</strong><small>Four simple questions</small></span></div>
+          <div><span class="detail-icon">◇</span><span><strong>No paperwork needed</strong><small>Your answers stay in this browser</small></span></div>
+        </div>
+        <div class="intro-bottom">A GOOD PLACE TO BEGIN <span>↘</span></div>
+      </div>
+
+      <div class="finder-card">
+        <div id="quiz">
+          <div class="card-top"><span>THE FINANCING FINDER</span><span id="step-label">01 / 04</span></div>
+          <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+          <form id="finder-form" novalidate>
+            <fieldset class="step" data-step="0">
+              <legend>First, what does your business do?</legend>
+              <p>Choose the option that feels closest. It’s okay if it’s not exact.</p>
+              <div class="option-grid">
+                <label class="option"><input type="radio" name="sector" value="agriculture" required><span><b>01</b>Agriculture &amp; farming</span></label>
+                <label class="option"><input type="radio" name="sector" value="manufacturing"><span><b>02</b>Manufacturing</span></label>
+                <label class="option"><input type="radio" name="sector" value="creative"><span><b>03</b>Creative industries</span></label>
+                <label class="option"><input type="radio" name="sector" value="health"><span><b>04</b>Health &amp; wellness</span></label>
+                <label class="option"><input type="radio" name="sector" value="retail"><span><b>05</b>Retail &amp; services</span></label>
+                <label class="option"><input type="radio" name="sector" value="other"><span><b>06</b>Something else</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="step" data-step="1" hidden>
+              <legend>What are you looking to do?</legend>
+              <p>Pick the main thing you need financing for right now.</p>
+              <div class="option-grid">
+                <label class="option"><input type="radio" name="purpose" value="equipment" required><span><b>01</b>Buy tools or equipment</span></label>
+                <label class="option"><input type="radio" name="purpose" value="energy"><span><b>02</b>Invest in clean energy</span></label>
+                <label class="option"><input type="radio" name="purpose" value="expand"><span><b>03</b>Grow or expand</span></label>
+                <label class="option"><input type="radio" name="purpose" value="working-capital"><span><b>04</b>Cover working capital</span></label>
+                <label class="option"><input type="radio" name="purpose" value="farm"><span><b>05</b>Grow crops or livestock</span></label>
+                <label class="option"><input type="radio" name="purpose" value="other"><span><b>06</b>Something else</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="step" data-step="2" hidden>
+              <legend>How much are you looking for?</legend>
+              <p>A rough estimate is perfectly fine. Enter an amount in Jamaican dollars.</p>
+              <label class="input-label" for="amount">AMOUNT NEEDED</label>
+              <div class="amount-input"><span>J$</span><input id="amount" name="amount" type="number" min="1" max="1000000000000" step="1" inputmode="numeric" placeholder="e.g. 500,000" required></div>
+              <div class="hint">This helps us find options that fit the size of your plans.</div>
+            </fieldset>
+            <fieldset class="step" data-step="3" hidden>
+              <legend>Do you have collateral?</legend>
+              <p>Collateral is an asset a lender may accept as security for a loan. It’s okay if you’re unsure.</p>
+              <div class="option-list">
+                <label class="option"><input type="radio" name="collateral" value="yes" required><span><b>01</b>Yes, I have collateral</span></label>
+                <label class="option"><input type="radio" name="collateral" value="no"><span><b>02</b>No, I don’t</span></label>
+                <label class="option"><input type="radio" name="collateral" value="unsure"><span><b>03</b>I’m not sure</span></label>
+              </div>
+            </fieldset>
+            <div class="form-footer">
+              <button class="back-button" id="back" type="button" hidden>← Back</button>
+              <span class="footer-hint" id="footer-hint">ONE STEP AT A TIME</span>
+              <button class="button button-dark next-button" type="submit" id="next">Next question <span aria-hidden="true">→</span></button>
+            </div>
+          </form>
+        </div>
+        <div id="results" hidden aria-live="polite">
+          <div class="card-top"><span>YOUR STARTING POINT</span><span>✳</span></div>
+          <div class="result-heading"><div class="eyebrow"><span class="eyebrow-dot"></span> MADE FOR YOUR NEXT MOVE</div><h3>Here’s where to start.</h3><p>Based on what you shared, these DBJ options may be worth a closer look.</p></div>
+          <div id="match-list"></div>
+          <div class="result-note" id="collateral-note"></div>
+          <p class="disclaimer">These are suggestions, not an eligibility check or loan offer. Terms, availability and eligibility can change; confirm details with DBJ or an approved financial institution.</p>
+          <div class="results-actions">
+            <a class="button button-dark" href="https://dbankjm.com/contact-us-3/" target="_blank" rel="noopener noreferrer">Talk to DBJ <span aria-hidden="true">↗</span></a>
+            <button type="button" class="back-button" id="restart">Start over ↺</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="how-heading"><div><div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE BY DESIGN</div><h2>A little clarity goes <em>a long way.</em></h2></div><p>You bring the ambition.<br>We’ll help with the first step.</p></div>
+      <div class="how-grid">
+        <article><span class="how-number">01 /</span><div class="how-symbol">✎</div><h3>Tell us your story</h3><p>Answer a few straightforward questions about your business and your goals.</p></article>
+        <article><span class="how-number">02 /</span><div class="how-symbol">✳</div><h3>Explore your options</h3><p>See relevant financing programmes and learn why they might be a place to start.</p></article>
+        <article><span class="how-number">03 /</span><div class="how-symbol">↗</div><h3>Take the next step</h3><p>Connect with DBJ or explore its approved financial institutions to discuss your needs.</p></article>
+      </div>
+    </section>
+    <section class="about-section" id="about">
+      <span class="about-star" aria-hidden="true">✳</span>
+      <div><div class="eyebrow">A NOTE FROM US</div><h2>Built for big dreams<br><em>and real people.</em></h2></div>
+      <div><p>Finance Finder is an independent starting point inspired by the Development Bank of Jamaica’s challenge to make development finance easier to navigate.</p><p>It is not affiliated with DBJ and does not submit an application. Always check programme details and availability directly with DBJ.</p><a href="https://dbankjm.com/loans/" target="_blank" rel="noopener noreferrer">Explore DBJ financing <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#top">finance<span>finder</span> <small>JAMAICA</small></a><p>A little guidance for your next big thing.</p><span>MADE WITH JAMAICA IN MIND ☀</span></footer>
+</body>
+</html>
